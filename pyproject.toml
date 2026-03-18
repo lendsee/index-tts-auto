@@ -1,0 +1,9 @@
+# 在index-tts的 pyproject.toml中添加以下依赖
+dependencies = [
+  # ===== 新增依赖 =====
+  "requests>=2.32.0",        # 调用 Ollama API
+  "pydub>=0.25.1",           # 合并音频
+  "soundfile>=0.12.1",       # 保存wav
+  "orjson>=3.10.0",          # 高性能JSON
+  "moviepy>=2.2.1",          # 视频
+]
